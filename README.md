@@ -1,2 +1,2 @@
 # Github CLI User Activity Tracker
-A beginner project I am using to get used to using APIs in python. 
+A CLI tool used to fetch the latest 29 events  of the given username.
